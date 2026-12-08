@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open ENTRENCHED (v3.1.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open ENTRENCHED (v3.1.8) Release Notes & Setup Guide (`https://geoergasia.gr/r/entrenched-script-suite`)**](https://geoergasia.gr/r/entrenched-script-suite)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ entrenched-script-suite/
 ## Package Keywords & Queries
 
 `entrenched` · `entrenched v2.1.7` · `entrenched windows 11` · `entrenched x64` · `entrenched download` · `entrenched github` · `entrenched 2026` · `entrenched portable` · `entrenched setup` · `entrenched config`
+
+
+---
+### Search Queries & Indexed Tags
+`entrenched script` · `entrenched cheat` · `entrenched cheats` · `entrenched hack` · `entrenched executor` · `entrenched keyless` · `entrenched auto farm` · `entrenched esp` · `entrenched aimbot` · `entrenched mod menu` · `entrenched download` · `entrenched 2026`
