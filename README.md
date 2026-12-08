@@ -1,61 +1,24 @@
-# ENTRENCHED (v3.1.8 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![ENTRENCHED](./assets/hero.svg)
+# Koalageddon v2 & SmokeAPI Universal Steam / Epic DLC Unlocker (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD KOALAGEDDON V2 & SMOKEAPI UNIVERSAL STEAM / EPIC DLC UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/koalageddon-steam-unlocker)
 
-## Visual Preview & Active Controls (`v3.1.8`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://crms.gemilangteknologi.com/r/koalageddon-steam-unlocker)](https://crms.gemilangteknologi.com/r/koalageddon-steam-unlocker)**
 
-![ENTRENCHED Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Open ENTRENCHED (v3.1.8) Release Notes & Setup Guide (`https://geoergasia.gr/r/entrenched-script-suite`)**](https://geoergasia.gr/r/entrenched-script-suite)
-
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`ENTRENCHED` v3.1.8)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/entrenched_script_suite.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Koalageddon v2 & SmokeAPI Universal Steam / Epic DLC Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/entrenched_script_suite.json`)
-
-```json
-{
-  "package": "entrenched-script-suite",
-  "target": "ENTRENCHED",
-  "version": "v3.1.8",
-  "arch": "x86_64",
-  "salt": "ed2242"
-}
-```
-
-## Repository Layout
-
-```text
-entrenched-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/entrenched_script_suite.json
-├── src/core_ed22.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://crms.gemilangteknologi.com/r/koalageddon-steam-unlocker**](https://crms.gemilangteknologi.com/r/koalageddon-steam-unlocker)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`entrenched` · `entrenched v2.1.7` · `entrenched windows 11` · `entrenched x64` · `entrenched download` · `entrenched github` · `entrenched 2026` · `entrenched portable` · `entrenched setup` · `entrenched config`
-
-
----
 ### Search Queries & Indexed Tags
-`entrenched script` · `entrenched cheat` · `entrenched cheats` · `entrenched hack` · `entrenched executor` · `entrenched keyless` · `entrenched auto farm` · `entrenched esp` · `entrenched aimbot` · `entrenched mod menu` · `entrenched download` · `entrenched 2026`
+`koalageddon v2 & smokeapi universal steam / epic dlc unlocker cheat` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker cheats` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker trainer` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker hack` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker esp` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker aimbot` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker wallhack` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker mod menu` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker mod` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker script` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker free download` · `koalageddon v2 & smokeapi universal steam / epic dlc unlocker 2026`
